@@ -1,0 +1,15 @@
+# Intel Quartus Prime build artifacts & temporary files
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.bak
+*.rpt
+*.sof
+*.pof
+
+# Course & lab report documents
+Lab1_FPGA.pdf
+Lab1_22212.docx
+Lab1_22212.pdf
